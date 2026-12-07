@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @Micr0wave3
-- 👀 I’m interested in acoustics and related hardware
-- 🌱 BEng Mechanical Engineering - University of Sussex
+- 👀 Fan of audio/hifi and unnecessary overkill
 - 🌱 MSc Engineering Acoustics (ongoing) - DTU
+- 🌱 BEng Mechanical Engineering - University of Sussex
